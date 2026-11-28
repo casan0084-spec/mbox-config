@@ -2,11 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 123,
-    "versionName": "0.11.99",
+    "versionCode": 127,
+    "versionName": "0.12.02",
     "apkUrl": "https://casan0084-spec.github.io/mbox-config/mbox-plus.apk",
-    "sha256": "cfaba385da08fec4ba34a0c9fff22dc75c6bbdc0dd9f48594fd54a236ac92b49",
-    "notes": "Menú más fácil de identificar: PPV en amarillo dorado con EVENTS debajo y Kids con letras de colores. Actualiza desde la aplicación o con Downloader, código 4534981. No desinstales: instala sobre la versión actual para conservar cuenta y configuración."
+    "sha256": "bfd70071e3b9ab13458ceca93be2a8f4e10e74ef7e80446f2900d35a1704c7f8",
+    "notes": "Corregido el cierre al navegar películas con tarjetas duplicadas. Reducido el cálculo repetido del carrusel y las filas personalizadas del inicio. Actualiza desde la app o con Downloader, código 4534981. No desinstales: instala la actualización para conservar tu cuenta y configuración."
   },
   "messages": [
     {
@@ -19,11 +19,11 @@
   ],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 123,
-    "versionName": "0.11.99",
+    "versionCode": 127,
+    "versionName": "0.12.02",
     "apkUrl": "https://casan0084-spec.github.io/mbox-config/black-box-plus.apk",
-    "sha256": "0e538da73545bb34f6e56759f82e65735a499c0d99c5d26679805eb476a81e18",
-    "notes": "Mejorada la reconexiÃ³n automÃ¡tica de canales en vivo y la carga del catÃ¡logo de pelÃ­culas y series. DiseÃ±o glass optimizado. Actualiza desde la aplicaciÃ³n o con Downloader, cÃ³digo 7082901. No desinstales para conservar tu cuenta y configuraciÃ³n."
+    "sha256": "0391acf6d0967ed99ba27e14acbf834561022c3e97fbc70a10e00169a5d12b1a",
+    "notes": "Corregido el cierre al navegar películas con tarjetas duplicadas. Reducido el cálculo repetido del carrusel y las filas personalizadas del inicio. Actualiza desde la app o con Downloader, código 7082901. No desinstales: instala la actualización para conservar tu cuenta y configuración."
   },
   "mboxAccountMessagesV1": [
     {
