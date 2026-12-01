@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "messages": [],
+  "update": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/imperium-tv.apk",
+    "sha256": "50a6730f4debe0fca3c7a807a485cbbe1ab34481c610c563cbfb732cca4921e4",
+    "notes": "Primera versi�n de IMPERIUM-TV."
+  }
+}
