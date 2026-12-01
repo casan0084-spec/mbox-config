@@ -19,11 +19,11 @@
   ],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 127,
-    "versionName": "0.12.02",
+    "versionCode": 128,
+    "versionName": "0.12.03",
     "apkUrl": "https://casan0084-spec.github.io/mbox-config/black-box-plus.apk",
-    "sha256": "0391acf6d0967ed99ba27e14acbf834561022c3e97fbc70a10e00169a5d12b1a",
-    "notes": "Corregido el cierre al navegar películas con tarjetas duplicadas. Reducido el cálculo repetido del carrusel y las filas personalizadas del inicio. Actualiza desde la app o con Downloader, código 7082901. No desinstales: instala la actualización para conservar tu cuenta y configuración."
+    "sha256": "0ff7d8b7f12a5d81610200ddc067e271719a5ef38cb7a3d13947ad8c600b08a9",
+    "notes": "Acceso visible a Adultos / categorías bloqueadas, protegido con PIN. PIN inicial 8585 si no tenías uno; se conserva tu PIN personalizado y puedes cambiarlo en Ajustes. Actualiza sin desinstalar para conservar tu cuenta y configuración."
   },
   "mboxAccountMessagesV1": [
     {
