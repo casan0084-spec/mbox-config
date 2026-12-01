@@ -2,11 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 127,
-    "versionName": "0.12.02",
+    "versionCode": 129,
+    "versionName": "0.12.04",
     "apkUrl": "https://casan0084-spec.github.io/mbox-config/mbox-plus.apk",
-    "sha256": "bfd70071e3b9ab13458ceca93be2a8f4e10e74ef7e80446f2900d35a1704c7f8",
-    "notes": "Corregido el cierre al navegar películas con tarjetas duplicadas. Reducido el cálculo repetido del carrusel y las filas personalizadas del inicio. Actualiza desde la app o con Downloader, código 4534981. No desinstales: instala la actualización para conservar tu cuenta y configuración."
+    "sha256": "55fbbfbd794b6848a7164d21e1e9c71af4f0182cc291f26884a97dd5b0cc8784",
+    "notes": "Mejoras de legibilidad en pel�culas y series y de presentaci�n en Mis servicios. Acceso a Adultos / categor�as bloqueadas protegido con PIN inicial 8585 si no tienes uno personalizado. Actualiza desde la app o con Downloader, c�digo 4534981. No desinstales para conservar tu cuenta y configuraci�n."
   },
   "messages": [
     {
@@ -19,11 +19,11 @@
   ],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 128,
-    "versionName": "0.12.03",
+    "versionCode": 129,
+    "versionName": "0.12.04",
     "apkUrl": "https://casan0084-spec.github.io/mbox-config/black-box-plus.apk",
-    "sha256": "0ff7d8b7f12a5d81610200ddc067e271719a5ef38cb7a3d13947ad8c600b08a9",
-    "notes": "Acceso visible a Adultos / categorías bloqueadas, protegido con PIN. PIN inicial 8585 si no tenías uno; se conserva tu PIN personalizado y puedes cambiarlo en Ajustes. Actualiza sin desinstalar para conservar tu cuenta y configuración."
+    "sha256": "c842026ffc58c86ad32dd77a1936b457c575b2931f5428b0e29546aa53b8533a",
+    "notes": "Mejoras de legibilidad en pel�culas y series y de presentaci�n en Mis servicios. Acceso a Adultos / categor�as bloqueadas protegido con PIN inicial 8585 si no tienes uno personalizado. Actualiza desde la app o con Downloader, c�digo 7082901. No desinstales para conservar tu cuenta y configuraci�n."
   },
   "mboxAccountMessagesV1": [
     {
