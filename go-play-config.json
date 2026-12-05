@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "expiryReminders": true,
-  "update": {
+  "blackBoxUpdate": {
     "versionCode": 10,
     "versionName": "1.0.9",
     "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.2.apk",
     "sha256": "3bb62664cca5f99a86c41bd2ca19e57ceb27fe5f93b69659c91058ae793fca27",
     "notes": "Improved subtitles: white or yellow text on black, or white with no background. During playback, open More > Subtitle style or Subtitle size. Your style is saved.\n\nSubtítulos mejorados: blanco o amarillo sobre negro, o blanco sin fondo. Durante la reproducción, abre Más > Estilo o Tamaño de subtítulos. El estilo se guarda."
   },
-  "messages": [
+  "blackBoxMessages": [
     {
       "id": "goplay-tv-109-subtitles",
       "title": "GO-PLAY+ TV 1.0.9 · Improved subtitles / Subtítulos mejorados",
