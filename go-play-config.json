@@ -2,17 +2,17 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 10,
-    "versionName": "1.0.9",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.2.apk",
-    "sha256": "3bb62664cca5f99a86c41bd2ca19e57ceb27fe5f93b69659c91058ae793fca27",
-    "notes": "Improved subtitles: white or yellow text on black, or white with no background. During playback, open More > Subtitle style or Subtitle size. Your style is saved.\n\nSubtítulos mejorados: blanco o amarillo sobre negro, o blanco sin fondo. Durante la reproducción, abre Más > Estilo o Tamaño de subtítulos. El estilo se guarda."
+    "versionCode": 11,
+    "versionName": "1.0.10",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.10.apk",
+    "sha256": "1f271d00bccd061dd593f8b72639b4b557cf985fbb049729296cff72e40515be",
+    "notes": "Movie search now keeps what you typed when you open a movie and return to the results. The improved subtitle styles are also included.\n\nLa búsqueda conserva lo que escribiste al abrir una película y volver a los resultados. También incluye los estilos de subtítulos mejorados."
   },
   "blackBoxMessages": [
     {
-      "id": "goplay-tv-109-subtitles",
-      "title": "GO-PLAY+ TV 1.0.9 · Improved subtitles / Subtítulos mejorados",
-      "body": "Choose white or yellow text on black, or white with no background. During playback, open More > Subtitle style or Subtitle size.\n\nElige blanco o amarillo sobre negro, o blanco sin fondo. Durante la reproducción, abre Más > Estilo o Tamaño de subtítulos.\n\nDownloader: 8294169."
+      "id": "goplay-tv-110-search",
+      "title": "GO-PLAY+ TV 1.0.10 · Movie search / Búsqueda de películas",
+      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nDownloader: 8294169."
     }
   ]
 }
