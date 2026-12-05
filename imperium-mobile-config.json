@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "expiryReminders": true,
+  "update": {
+    "versionCode": 10,
+    "versionName": "1.0.9-Mobile",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-Mobile-1.0.9.apk",
+    "sha256": "6c295a351633a5c98b365b02cf8e9910b8ada29f50d235d5cd8bbb349cae49ba",
+    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
+  },
+  "messages": [
+    {
+      "id": "imperium-mobile-search-10",
+      "title": "IMPERIUM Mobile 1.0.9 · Búsqueda de películas / Movie search",
+      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nDownloader: 1626595."
+    }
+  ]
+}

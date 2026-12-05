@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "expiryReminders": true,
+  "update": {
+    "versionCode": 137,
+    "versionName": "0.12.12-Mobile",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-Mobile-0.12.12.apk",
+    "sha256": "ab01d1e15f13d5350e22d464a33fc1c23a095620ddb85b259655f22b922eb7bf",
+    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
+  },
+  "messages": [
+    {
+      "id": "mbox-mobile-search-137",
+      "title": "MBOX+ Mobile 0.12.12 · Búsqueda de películas / Movie search",
+      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nDownloader: 5123546."
+    }
+  ]
+}

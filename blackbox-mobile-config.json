@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "expiryReminders": true,
+  "blackBoxUpdate": {
+    "versionCode": 137,
+    "versionName": "0.12.12-Mobile",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-Mobile-0.12.12.apk",
+    "sha256": "24bca9fc368b7e8721eecd1d8df881fb7ad9871beae62a475ceed7a0b7b81b68",
+    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
+  },
+  "blackBoxMessages": [
+    {
+      "id": "blackbox-mobile-search-137",
+      "title": "Black Box+ Mobile 0.12.12 · Búsqueda de películas / Movie search",
+      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nDownloader: 6665501."
+    }
+  ]
+}

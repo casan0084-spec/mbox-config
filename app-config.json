@@ -2,11 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 129,
-    "versionName": "0.12.04",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/mbox-plus.apk",
-    "sha256": "55fbbfbd794b6848a7164d21e1e9c71af4f0182cc291f26884a97dd5b0cc8784",
-    "notes": "Mejoras de legibilidad en pel�culas y series y de presentaci�n en Mis servicios. Acceso a Adultos / categor�as bloqueadas protegido con PIN inicial 8585 si no tienes uno personalizado. Actualiza desde la app o con Downloader, c�digo 4534981. No desinstales para conservar tu cuenta y configuraci�n."
+    "versionCode": 137,
+    "versionName": "0.12.12",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.12.apk",
+    "sha256": "ad64a9ab22b59f92731dc1ebe8457308bc99de01f86473283a49ca333999553d",
+    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
   },
   "messages": [
     {
@@ -15,15 +15,20 @@
       "id": "mbox-0-11-90-disponible-20261123",
       "startsAt": 0,
       "endsAt": 0
+    },
+    {
+      "id": "mbox-tv-search-137",
+      "title": "MBOX+ TV 0.12.12 · Búsqueda de películas / Movie search",
+      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo."
     }
   ],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 129,
-    "versionName": "0.12.04",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/black-box-plus.apk",
-    "sha256": "c842026ffc58c86ad32dd77a1936b457c575b2931f5428b0e29546aa53b8533a",
-    "notes": "Mejoras de legibilidad en pel�culas y series y de presentaci�n en Mis servicios. Acceso a Adultos / categor�as bloqueadas protegido con PIN inicial 8585 si no tienes uno personalizado. Actualiza desde la app o con Downloader, c�digo 7082901. No desinstales para conservar tu cuenta y configuraci�n."
+    "versionCode": 137,
+    "versionName": "0.12.12",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.12.apk",
+    "sha256": "17cb9ade32c74348164bdc2381bc5ef51c33908d6d1745bad2f545dd46f95e15",
+    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
   },
   "mboxAccountMessagesV1": [
     {
@@ -34,6 +39,13 @@
       "endsAt": 0,
       "installedBefore": 1795837419,
       "startsAt": 0
+    }
+  ],
+  "blackBoxMessages": [
+    {
+      "id": "blackbox-tv-search-137",
+      "title": "Black Box+ TV 0.12.12 · Búsqueda de películas / Movie search",
+      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo."
     }
   ]
 }
