@@ -1,17 +1,11 @@
 {
   "schema": 1,
-  "messages": [
-    {
-      "id": "imperium-tv-search-10",
-      "title": "IMPERIUM TV 1.0.9 · Búsqueda de películas / Movie search",
-      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo."
-    }
-  ],
+  "messages": [],
   "update": {
-    "versionCode": 10,
-    "versionName": "1.0.9",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.9.apk",
-    "sha256": "be7866081f7e0dcf593340ec8f52ef3c8f88f806efe51b28c6230d3ca98f7147",
-    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
+    "versionCode": 11,
+    "versionName": "1.0.10",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.10.apk",
+    "sha256": "76afe90845f037b60e8b861c8f533a7f0f9456b2bb9fe6d01c6909fd881603a4",
+    "notes": "Mejoramos el contraste de Quedarme y Salir y la visibilidad del foco al usar el control remoto. / Improved Exit and Stay contrast and remote focus visibility."
   }
 }
