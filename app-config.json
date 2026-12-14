@@ -2,33 +2,20 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 137,
-    "versionName": "0.12.12",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.12.apk",
-    "sha256": "ad64a9ab22b59f92731dc1ebe8457308bc99de01f86473283a49ca333999553d",
-    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
+    "versionCode": 138,
+    "versionName": "0.12.13",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.13.apk",
+    "sha256": "2e5fad523e16f6c0312831913f72956f640c509e01669e2cf3b6eca903f7a72c",
+    "notes": "Ahora Quedarme y Salir tienen texto blanco y el botón seleccionado se ilumina al usar el control. / Exit and Stay now use white text and highlight the selected button."
   },
-  "messages": [
-    {
-      "title": "¡MBOX-PLUS V2 0.11.90 ya está disponible!",
-      "body": "Se corrigió el cierre de la app al navegar por Series.\n\nActualiza desde la aplicación con el botón «Descargar actualización» o usa Downloader con el código 4534981.\n\nIMPORTANTE: No desinstales la app. Instala la actualización sobre la versión actual para conservar tu cuenta y configuración.",
-      "id": "mbox-0-11-90-disponible-20261123",
-      "startsAt": 0,
-      "endsAt": 0
-    },
-    {
-      "id": "mbox-tv-search-137",
-      "title": "MBOX+ TV 0.12.12 · Búsqueda de películas / Movie search",
-      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo."
-    }
-  ],
+  "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 137,
-    "versionName": "0.12.12",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.12.apk",
-    "sha256": "17cb9ade32c74348164bdc2381bc5ef51c33908d6d1745bad2f545dd46f95e15",
-    "notes": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nIncludes improved subtitle styles. / Incluye los estilos de subtítulos mejorados."
+    "versionCode": 138,
+    "versionName": "0.12.13",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.13.apk",
+    "sha256": "8104d99ca96439c41c5915a0a82ed732f56424c6673ddaa1d714baf4075e6bde",
+    "notes": "Ahora Quedarme y Salir tienen texto blanco y el botón seleccionado se ilumina al usar el control. / Exit and Stay now use white text and highlight the selected button."
   },
   "mboxAccountMessagesV1": [
     {
@@ -41,11 +28,5 @@
       "startsAt": 0
     }
   ],
-  "blackBoxMessages": [
-    {
-      "id": "blackbox-tv-search-137",
-      "title": "Black Box+ TV 0.12.12 · Búsqueda de películas / Movie search",
-      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo."
-    }
-  ]
+  "blackBoxMessages": []
 }

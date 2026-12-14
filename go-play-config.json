@@ -2,17 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 11,
-    "versionName": "1.0.10",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.10.apk",
-    "sha256": "1f271d00bccd061dd593f8b72639b4b557cf985fbb049729296cff72e40515be",
-    "notes": "Movie search now keeps what you typed when you open a movie and return to the results. The improved subtitle styles are also included.\n\nLa búsqueda conserva lo que escribiste al abrir una película y volver a los resultados. También incluye los estilos de subtítulos mejorados."
+    "versionCode": 12,
+    "versionName": "1.0.11",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.11.apk",
+    "sha256": "9695341bfe43f7f25df0fe28538dd8fe81f7898136a814ce26ec3d28a5380d7e",
+    "notes": "Ahora Quedarme y Salir tienen texto blanco y el botón seleccionado se ilumina al usar el control. / Exit and Stay now use white text and highlight the selected button."
   },
-  "blackBoxMessages": [
-    {
-      "id": "goplay-tv-110-search",
-      "title": "GO-PLAY+ TV 1.0.10 · Movie search / Búsqueda de películas",
-      "body": "Open a movie from Search, then go back to see the same search without typing it again.\n\nAbre una película desde Buscar y vuelve a los resultados sin tener que escribir de nuevo.\n\nDownloader: 8294169."
-    }
-  ]
+  "blackBoxMessages": []
 }
