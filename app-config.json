@@ -4,8 +4,8 @@
   "update": {
     "versionCode": 140,
     "versionName": "0.12.15",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.15.apk",
-    "sha256": "250a28bb3cc93aee576fdd233dbdd04b832099d82c8d669ac4cf5dd6a1baf5c5",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.15-r1.apk",
+    "sha256": "13bf3c3389a9df65beff34bb55c274ed3169c3053fb2d484f91f2fdc7f0fb48b",
     "notes": "Nueva galería de películas y series. Explora categorías en tres columnas y retoma tus películas y episodios con el progreso visible. / New movie and series gallery. Browse categories in three columns and resume movies and episodes with visible progress."
   },
   "messages": [],
