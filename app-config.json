@@ -2,11 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 138,
-    "versionName": "0.12.13",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.13.apk",
-    "sha256": "2e5fad523e16f6c0312831913f72956f640c509e01669e2cf3b6eca903f7a72c",
-    "notes": "Ahora Quedarme y Salir tienen texto blanco y el botón seleccionado se ilumina al usar el control. / Exit and Stay now use white text and highlight the selected button."
+    "versionCode": 140,
+    "versionName": "0.12.15",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.15.apk",
+    "sha256": "250a28bb3cc93aee576fdd233dbdd04b832099d82c8d669ac4cf5dd6a1baf5c5",
+    "notes": "Nueva galería de películas y series. Explora categorías en tres columnas y retoma tus películas y episodios con el progreso visible. / New movie and series gallery. Browse categories in three columns and resume movies and episodes with visible progress."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
