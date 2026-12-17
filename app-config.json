@@ -2,20 +2,20 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 143,
-    "versionName": "0.12.18",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.18.apk",
-    "sha256": "e1934adf43424de1019f7244d98e60ef21220d98cfe9f8c9b99717ddae76af8e",
-    "notes": "En Buscar, pulsa Menú para filtrar canales, películas o series, ver o borrar búsquedas de la sesión y usar la voz en equipos compatibles. También mejoramos la galería y la reanudación. / In Search, press Menu to filter channels, movies or series, view or clear session searches and use voice on supported devices. Improved gallery and playback resume."
+    "versionCode": 144,
+    "versionName": "0.12.19",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.19.apk",
+    "sha256": "c77c31a38755d98725613eb86bf542f0f7d410097146e618a739bdac3bb7dfbe",
+    "notes": "Mejoras en Multipantalla. Al entrar desde un canal, la app calcula mejor cuántas pantallas admite tu cuenta y aclara el aviso de límite. En Canales, elige Multi. Usa las flechas para cambiar el audio. Necesitas una conexión libre por canal. / Multiview now counts available screens more accurately when opened from a live channel. The screen limit message is clearer. Go to Channels, select Multi and use the arrows to switch audio. Each channel needs a free connection."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 141,
-    "versionName": "0.12.16",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.16.apk",
-    "sha256": "8284f1af858338fd0920d66cd95dbd45567d4d6fc9b082f132b5cda20df23332",
-    "notes": "En Buscar, pulsa Menú para filtrar canales, películas o series, ver o borrar búsquedas de la sesión y usar la voz en equipos compatibles. También mejoramos la galería y la reanudación. / In Search, press Menu to filter channels, movies or series, view or clear session searches and use voice on supported devices. Improved gallery and playback resume."
+    "versionCode": 142,
+    "versionName": "0.12.17",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.17.apk",
+    "sha256": "09b45b4d3e7b92e49a77c8bd4059b047d55ed07bef922511d7d9c41a9b7f4c06",
+    "notes": "Mejoras en Multipantalla. Al entrar desde un canal, la app calcula mejor cuántas pantallas admite tu cuenta y aclara el aviso de límite. En Canales, elige Multi. Usa las flechas para cambiar el audio. Necesitas una conexión libre por canal. / Multiview now counts available screens more accurately when opened from a live channel. The screen limit message is clearer. Go to Channels, select Multi and use the arrows to switch audio. Each channel needs a free connection."
   },
   "mboxAccountMessagesV1": [
     {

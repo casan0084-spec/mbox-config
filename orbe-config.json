@@ -1,0 +1,12 @@
+{
+  "packageName": "com.solano.orbetv",
+  "update": {
+    "notesEs": "Multiview comprueba las conexiones disponibles antes de reproducir. Si un canal falla, selecciónalo y pulsa OK para reintentarlo sin interrumpir los demás. Incluye avisos de futuras versiones.",
+    "notesEn": "Multiview checks available connections before playback. If a channel fails, select it and press OK to retry without interrupting the others. Includes future update notices.",
+    "versionCode": 11,
+    "versionName": "1.0.10",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.10.apk",
+    "sha256": "6f838ff7ad76c383d2690bf78f1bf7f48e4bf9f40f97c9414cee4e7c3407427c",
+    "notes": "Multiview comprueba las conexiones disponibles antes de reproducir. Si un canal falla, selecciónalo y pulsa OK para reintentarlo sin interrumpir los demás. Incluye avisos de futuras versiones. / Multiview checks available connections before playback. If a channel fails, select it and press OK to retry without interrupting the others. Includes future update notices."
+  }
+}

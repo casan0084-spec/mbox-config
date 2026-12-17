@@ -2,10 +2,10 @@
   "schema": 1,
   "messages": [],
   "update": {
-    "versionCode": 14,
-    "versionName": "1.0.13",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.13.apk",
-    "sha256": "81727dcc6b9ed1c5342bac2e7adaac37922ffc59be20be535e4868f638280c56",
-    "notes": "En Buscar, pulsa Menú para filtrar canales, películas o series, ver o borrar búsquedas de la sesión y usar la voz en equipos compatibles. También mejoramos la galería y la reanudación. / In Search, press Menu to filter channels, movies or series, view or clear session searches and use voice on supported devices. Improved gallery and playback resume."
+    "versionCode": 15,
+    "versionName": "1.0.14",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.14.apk",
+    "sha256": "7cba335c1676348ecf4d3abd291e3e41d13cf8553ad2d66ce24d69b29cee5ab9",
+    "notes": "Mejoras en Multipantalla. Al entrar desde un canal, la app calcula mejor cuántas pantallas admite tu cuenta y aclara el aviso de límite. En Canales, elige Multi. Usa las flechas para cambiar el audio. Necesitas una conexión libre por canal. / Multiview now counts available screens more accurately when opened from a live channel. The screen limit message is clearer. Go to Channels, select Multi and use the arrows to switch audio. Each channel needs a free connection."
   }
 }

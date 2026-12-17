@@ -2,11 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 15,
-    "versionName": "1.0.14",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.14.apk",
-    "sha256": "3428d2550ddf7195658e50cbd236920fdfa84870ca599b17df09b255a6062221",
-    "notes": "En Buscar, pulsa Menú para filtrar canales, películas o series, ver o borrar búsquedas de la sesión y usar la voz en equipos compatibles. También mejoramos la galería y la reanudación. / In Search, press Menu to filter channels, movies or series, view or clear session searches and use voice on supported devices. Improved gallery and playback resume."
+    "versionCode": 16,
+    "versionName": "1.0.15",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.15.apk",
+    "sha256": "4c2a0c48679dba4678626992c3e5acdca5713094ac0b37e3a2f078d0ca73698d",
+    "notes": "Multiview now counts available screens more accurately when opened from a live channel. The screen limit message is clearer. Go to Channels, select Multi and use the arrows to switch audio. Each channel needs a free connection. / Mejoras en Multipantalla. Al entrar desde un canal, la app calcula mejor cuántas pantallas admite tu cuenta y aclara el aviso de límite. En Canales, elige Multi. Usa las flechas para cambiar el audio. Necesitas una conexión libre por canal."
   },
   "blackBoxMessages": []
 }
