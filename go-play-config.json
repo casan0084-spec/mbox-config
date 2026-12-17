@@ -2,11 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 13,
-    "versionName": "1.0.12",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.12.apk",
-    "sha256": "1119ff0044f9912e5a14ee5072b60fa8a2d4ad704486916fa561891253585dba",
-    "notes": "Ajustes con iconos, selección más visible al usar el control y versión instalada corregida. / Settings now has icons, clearer remote navigation and an accurate installed version."
+    "versionCode": 15,
+    "versionName": "1.0.14",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.14.apk",
+    "sha256": "3428d2550ddf7195658e50cbd236920fdfa84870ca599b17df09b255a6062221",
+    "notes": "En Buscar, pulsa Menú para filtrar canales, películas o series, ver o borrar búsquedas de la sesión y usar la voz en equipos compatibles. También mejoramos la galería y la reanudación. / In Search, press Menu to filter channels, movies or series, view or clear session searches and use voice on supported devices. Improved gallery and playback resume."
   },
   "blackBoxMessages": []
 }
