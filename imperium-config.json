@@ -2,10 +2,10 @@
   "schema": 1,
   "messages": [],
   "update": {
-    "versionCode": 11,
-    "versionName": "1.0.10",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.10.apk",
-    "sha256": "76afe90845f037b60e8b861c8f533a7f0f9456b2bb9fe6d01c6909fd881603a4",
-    "notes": "Mejoramos el contraste de Quedarme y Salir y la visibilidad del foco al usar el control remoto. / Improved Exit and Stay contrast and remote focus visibility."
+    "versionCode": 12,
+    "versionName": "1.0.11",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.11.apk",
+    "sha256": "55f2d3f0cd7033fc1bc6c04de8a64c1ed91c1d81664fc8dea167fcd21bff4637",
+    "notes": "Ajustes con iconos, selección más visible al usar el control y versión instalada corregida. / Settings now has icons, clearer remote navigation and an accurate installed version."
   }
 }

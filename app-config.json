@@ -2,20 +2,20 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 140,
-    "versionName": "0.12.15",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.15-r1.apk",
-    "sha256": "13bf3c3389a9df65beff34bb55c274ed3169c3053fb2d484f91f2fdc7f0fb48b",
-    "notes": "Nueva galería de películas y series. Explora categorías en tres columnas y retoma tus películas y episodios con el progreso visible. / New movie and series gallery. Browse categories in three columns and resume movies and episodes with visible progress."
+    "versionCode": 141,
+    "versionName": "0.12.16",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.16.apk",
+    "sha256": "b63a4d99542e79446f182ff51d2cd3c9834b95736f26d81bfbadf91a4d935153",
+    "notes": "Ajustes con iconos, selección más visible al usar el control y versión instalada corregida. / Settings now has icons, clearer remote navigation and an accurate installed version."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 138,
-    "versionName": "0.12.13",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.13.apk",
-    "sha256": "8104d99ca96439c41c5915a0a82ed732f56424c6673ddaa1d714baf4075e6bde",
-    "notes": "Ahora Quedarme y Salir tienen texto blanco y el botón seleccionado se ilumina al usar el control. / Exit and Stay now use white text and highlight the selected button."
+    "versionCode": 139,
+    "versionName": "0.12.14",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.14.apk",
+    "sha256": "8fd79cd7a6244b54de0d0c9c43a9e73f60af79a394c93e60d3889f66fa24dd80",
+    "notes": "Ajustes con iconos, selección más visible al usar el control y versión instalada corregida. / Settings now has icons, clearer remote navigation and an accurate installed version."
   },
   "mboxAccountMessagesV1": [
     {

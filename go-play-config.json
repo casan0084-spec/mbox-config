@@ -2,11 +2,11 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 12,
-    "versionName": "1.0.11",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.11.apk",
-    "sha256": "9695341bfe43f7f25df0fe28538dd8fe81f7898136a814ce26ec3d28a5380d7e",
-    "notes": "Ahora Quedarme y Salir tienen texto blanco y el botón seleccionado se ilumina al usar el control. / Exit and Stay now use white text and highlight the selected button."
+    "versionCode": 13,
+    "versionName": "1.0.12",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.12.apk",
+    "sha256": "1119ff0044f9912e5a14ee5072b60fa8a2d4ad704486916fa561891253585dba",
+    "notes": "Ajustes con iconos, selección más visible al usar el control y versión instalada corregida. / Settings now has icons, clearer remote navigation and an accurate installed version."
   },
   "blackBoxMessages": []
 }
