@@ -1,12 +1,12 @@
 {
   "packageName": "com.solano.orbetv",
   "update": {
-    "notesEs": "Al volver de una serie, queda seleccionada la misma portada. Si falta la imagen, verás un icono de OrbeTV junto al título.",
-    "notesEn": "Return from a series and keep the same poster selected. When artwork is missing, an OrbeTV icon appears next to the title.",
-    "versionCode": 13,
-    "versionName": "1.0.12",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.12.apk",
-    "sha256": "6c9ec28e6240ffbe1a50b7922705e5d64bfed7b05666b2e3a17f480fd8c2cbbb",
-    "notes": "Al volver de una serie, queda seleccionada la misma portada. Si falta la imagen, verás un icono de OrbeTV junto al título. / Return from a series and keep the same poster selected. When artwork is missing, an OrbeTV icon appears next to the title."
+    "notesEs": "Ajustamos el inicio de películas y episodios. Si se corta la conexión, la app intenta retomar la reproducción donde se interrumpió. Al poner en pausa, se suspenden los reintentos.",
+    "notesEn": "We adjusted how movies and episodes start. If the connection drops, the app tries to resume where playback stopped. Automatic retries stop while playback is paused.",
+    "versionCode": 14,
+    "versionName": "1.0.13",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.13.apk",
+    "sha256": "0504d292d993ca71601924e8451fdd0a7c664d09255f99f2eeff4d47bc4ba765",
+    "notes": "Ajustamos el inicio de películas y episodios. Si se corta la conexión, la app intenta retomar la reproducción donde se interrumpió. Al poner en pausa, se suspenden los reintentos. / We adjusted how movies and episodes start. If the connection drops, the app tries to resume where playback stopped. Automatic retries stop while playback is paused."
   }
 }
