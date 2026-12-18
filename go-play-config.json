@@ -2,11 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 16,
-    "versionName": "1.0.15",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.15.apk",
-    "sha256": "4c2a0c48679dba4678626992c3e5acdca5713094ac0b37e3a2f078d0ca73698d",
-    "notes": "Multiview now counts available screens more accurately when opened from a live channel. The screen limit message is clearer. Go to Channels, select Multi and use the arrows to switch audio. Each channel needs a free connection. / Mejoras en Multipantalla. Al entrar desde un canal, la app calcula mejor cuántas pantallas admite tu cuenta y aclara el aviso de límite. En Canales, elige Multi. Usa las flechas para cambiar el audio. Necesitas una conexión libre por canal."
+    "versionCode": 18,
+    "versionName": "1.0.17",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.17.apk",
+    "sha256": "03640441b2f196e40813f13f225a8768a218b70bb264dec086e15dd7f960e3bb",
+    "notes": "See which poster is selected as you browse Movies and Series with your remote. On Home, use Continue Watching to pick up a movie or episode where you left off. / Ahora es más fácil ver qué portada seleccionaste con el control en la galería de Películas y Series. En Inicio, usa «Continuar viendo» para retomar una película o un episodio.",
+    "notesEs": "Ahora es más fácil ver qué portada seleccionaste con el control en la galería de Películas y Series. En Inicio, usa «Continuar viendo» para retomar una película o un episodio.",
+    "notesEn": "See which poster is selected as you browse Movies and Series with your remote. On Home, use Continue Watching to pick up a movie or episode where you left off."
   },
   "blackBoxMessages": []
 }
