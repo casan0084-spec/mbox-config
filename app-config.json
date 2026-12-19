@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 147,
-    "versionName": "0.12.22",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.22.apk",
-    "sha256": "f7b2434cd154c23582ee9399fe71e5acd71156532a50c2c72d838e346c8b2029",
-    "notes": "Ajustamos el inicio de películas y episodios. Si se corta la conexión, la app intenta retomar la reproducción donde se interrumpió. Al poner en pausa, se suspenden los reintentos. / We adjusted how movies and episodes start. If the connection drops, the app tries to resume where playback stopped. Automatic retries stop while playback is paused.",
-    "notesEs": "Ajustamos el inicio de películas y episodios. Si se corta la conexión, la app intenta retomar la reproducción donde se interrumpió. Al poner en pausa, se suspenden los reintentos.",
-    "notesEn": "We adjusted how movies and episodes start. If the connection drops, the app tries to resume where playback stopped. Automatic retries stop while playback is paused."
+    "versionCode": 148,
+    "versionName": "0.12.23",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.23.apk",
+    "sha256": "7618b3cf5fff83c6acc63bdbf3753a37fd451bbeb129e927c4b54f596bf4a554",
+    "notes": "Nuevo menú con iconos uniformes y selección más visible. Adultos tiene su propia sección antes de Ajustes. El PIN se oculta al escribir y se vuelve a pedir al entrar de nuevo. / The new menu has consistent icons and a clearer selection highlight. Adults now has its own section before Settings. Your PIN stays hidden as you type and is required each time you return.",
+    "notesEs": "Nuevo menú con iconos uniformes y selección más visible. Adultos tiene su propia sección antes de Ajustes. El PIN se oculta al escribir y se vuelve a pedir al entrar de nuevo.",
+    "notesEn": "The new menu has consistent icons and a clearer selection highlight. Adults now has its own section before Settings. Your PIN stays hidden as you type and is required each time you return."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
