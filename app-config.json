@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 148,
-    "versionName": "0.12.23",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.23.apk",
-    "sha256": "7618b3cf5fff83c6acc63bdbf3753a37fd451bbeb129e927c4b54f596bf4a554",
-    "notes": "Nuevo menú con iconos uniformes y selección más visible. Adultos tiene su propia sección antes de Ajustes. El PIN se oculta al escribir y se vuelve a pedir al entrar de nuevo. / The new menu has consistent icons and a clearer selection highlight. Adults now has its own section before Settings. Your PIN stays hidden as you type and is required each time you return.",
-    "notesEs": "Nuevo menú con iconos uniformes y selección más visible. Adultos tiene su propia sección antes de Ajustes. El PIN se oculta al escribir y se vuelve a pedir al entrar de nuevo.",
-    "notesEn": "The new menu has consistent icons and a clearer selection highlight. Adults now has its own section before Settings. Your PIN stays hidden as you type and is required each time you return."
+    "versionCode": 151,
+    "versionName": "0.12.26",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.26.apk",
+    "sha256": "7107fdbb3da2953d58af8d699952ead5e360ad47055a5b0112dce934d69c86bc",
+    "notes": "Corregimos la carga de Adultos después del PIN. Si faltan canales, pulsa Actualizar para reintentar. Al salir de pantalla completa con Atrás, el canal sigue en la vista previa. También mejoramos los iconos del menú. / Fixed an issue that could keep Adults loading after PIN entry. If channels are missing, select Refresh to try again. Press Back from full screen to keep watching in the preview. We also improved the menu icons.",
+    "notesEs": "Corregimos la carga de Adultos después del PIN. Si faltan canales, pulsa Actualizar para reintentar. Al salir de pantalla completa con Atrás, el canal sigue en la vista previa. También mejoramos los iconos del menú.",
+    "notesEn": "Fixed an issue that could keep Adults loading after PIN entry. If channels are missing, select Refresh to try again. Press Back from full screen to keep watching in the preview. We also improved the menu icons."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
