@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 18,
-    "versionName": "1.0.17",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.17.apk",
-    "sha256": "03640441b2f196e40813f13f225a8768a218b70bb264dec086e15dd7f960e3bb",
-    "notes": "See which poster is selected as you browse Movies and Series with your remote. On Home, use Continue Watching to pick up a movie or episode where you left off. / Ahora es más fácil ver qué portada seleccionaste con el control en la galería de Películas y Series. En Inicio, usa «Continuar viendo» para retomar una película o un episodio.",
-    "notesEs": "Ahora es más fácil ver qué portada seleccionaste con el control en la galería de Películas y Series. En Inicio, usa «Continuar viendo» para retomar una película o un episodio.",
-    "notesEn": "See which poster is selected as you browse Movies and Series with your remote. On Home, use Continue Watching to pick up a movie or episode where you left off."
+    "versionCode": 19,
+    "versionName": "1.0.18",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.18.apk",
+    "sha256": "a9c7c3c687359a4955ef6d6de6aa376c481a46fba5807a3ce94d788bcbcc0e0e",
+    "notes": "On Fire TV Stick Lite, the app favors a compatible track when available and lets you know if the video exceeds the device’s supported resolution. / En Fire TV Stick Lite, la app da prioridad a una pista compatible cuando está disponible y avisa si el video supera la resolución del equipo.",
+    "notesEs": "En Fire TV Stick Lite, la app da prioridad a una pista compatible cuando está disponible y avisa si el video supera la resolución del equipo.",
+    "notesEn": "On Fire TV Stick Lite, the app favors a compatible track when available and lets you know if the video exceeds the device’s supported resolution."
   },
   "blackBoxMessages": []
 }
