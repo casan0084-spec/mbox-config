@@ -2,12 +2,12 @@
   "schema": 1,
   "messages": [],
   "update": {
-    "versionCode": 17,
-    "versionName": "1.0.16",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.16.apk",
-    "sha256": "9c605430080f91e1cb012f5e9e3d432429ba64351dc41821e562e3f540dc1c49",
-    "notes": "Ahora es más fácil ver qué portada seleccionaste con el control en la galería de Películas y Series. En Inicio, usa «Continuar viendo» para retomar una película o un episodio. / See which poster is selected as you browse Movies and Series with your remote. On Home, use Continue Watching to pick up a movie or episode where you left off.",
-    "notesEs": "Ahora es más fácil ver qué portada seleccionaste con el control en la galería de Películas y Series. En Inicio, usa «Continuar viendo» para retomar una película o un episodio.",
-    "notesEn": "See which poster is selected as you browse Movies and Series with your remote. On Home, use Continue Watching to pick up a movie or episode where you left off."
+    "versionCode": 20,
+    "versionName": "1.0.19",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.19.apk",
+    "sha256": "b01338efee27155500e4fcb83a529b09a519cbbc0ffd070593d3920830f69c11",
+    "notes": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa. / Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview.",
+    "notesEs": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
+    "notesEn": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview."
   }
 }

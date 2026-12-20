@@ -2,24 +2,24 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 151,
-    "versionName": "0.12.26",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.26.apk",
-    "sha256": "7107fdbb3da2953d58af8d699952ead5e360ad47055a5b0112dce934d69c86bc",
-    "notes": "Corregimos la carga de Adultos después del PIN. Si faltan canales, pulsa Actualizar para reintentar. Al salir de pantalla completa con Atrás, el canal sigue en la vista previa. También mejoramos los iconos del menú. / Fixed an issue that could keep Adults loading after PIN entry. If channels are missing, select Refresh to try again. Press Back from full screen to keep watching in the preview. We also improved the menu icons.",
-    "notesEs": "Corregimos la carga de Adultos después del PIN. Si faltan canales, pulsa Actualizar para reintentar. Al salir de pantalla completa con Atrás, el canal sigue en la vista previa. También mejoramos los iconos del menú.",
-    "notesEn": "Fixed an issue that could keep Adults loading after PIN entry. If channels are missing, select Refresh to try again. Press Back from full screen to keep watching in the preview. We also improved the menu icons."
+    "versionCode": 152,
+    "versionName": "0.12.27",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.27.apk",
+    "sha256": "30723fd07f079ccc05975611e7bd33775374815fc0bca236dcece6310cd9a13f",
+    "notes": "Descubre hasta seis canales de PPV en Inicio, con prioridad para los eventos de hoy. Conservamos Continuar viendo. / Find up to six PPV channels on Home, with today's events first. Continue Watching is still here.",
+    "notesEs": "Descubre hasta seis canales de PPV en Inicio, con prioridad para los eventos de hoy. Conservamos Continuar viendo.",
+    "notesEn": "Find up to six PPV channels on Home, with today's events first. Continue Watching is still here."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 145,
-    "versionName": "0.12.20",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.20.apk",
-    "sha256": "b6476b3ac26e1fc7b22e3c940d74432f9b563c51a9b6db2d5724dab27185982b",
-    "notes": "Ajustamos el inicio de películas y episodios. Si se corta la conexión, la app intenta retomar la reproducción donde se interrumpió. Al poner en pausa, se suspenden los reintentos. / We adjusted how movies and episodes start. If the connection drops, the app tries to resume where playback stopped. Automatic retries stop while playback is paused.",
-    "notesEs": "Ajustamos el inicio de películas y episodios. Si se corta la conexión, la app intenta retomar la reproducción donde se interrumpió. Al poner en pausa, se suspenden los reintentos.",
-    "notesEn": "We adjusted how movies and episodes start. If the connection drops, the app tries to resume where playback stopped. Automatic retries stop while playback is paused."
+    "versionCode": 147,
+    "versionName": "0.12.22",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.22.apk",
+    "sha256": "47a43fce390f4e0b650147021dce7d1f1acae44053238f8a4767b85c4988446d",
+    "notes": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa. / Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview.",
+    "notesEs": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
+    "notesEn": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview."
   },
   "mboxAccountMessagesV1": [],
   "blackBoxMessages": []

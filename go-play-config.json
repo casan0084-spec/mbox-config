@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 19,
-    "versionName": "1.0.18",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.18.apk",
-    "sha256": "a9c7c3c687359a4955ef6d6de6aa376c481a46fba5807a3ce94d788bcbcc0e0e",
-    "notes": "On Fire TV Stick Lite, the app favors a compatible track when available and lets you know if the video exceeds the device’s supported resolution. / En Fire TV Stick Lite, la app da prioridad a una pista compatible cuando está disponible y avisa si el video supera la resolución del equipo.",
-    "notesEs": "En Fire TV Stick Lite, la app da prioridad a una pista compatible cuando está disponible y avisa si el video supera la resolución del equipo.",
-    "notesEn": "On Fire TV Stick Lite, the app favors a compatible track when available and lets you know if the video exceeds the device’s supported resolution."
+    "versionCode": 21,
+    "versionName": "1.0.20",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.20.apk",
+    "sha256": "023a8ea14915bfc20a87b34803b5f2e2c6e05d9eb1f00743f2db53ea769a4a5b",
+    "notes": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview. / Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
+    "notesEs": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
+    "notesEn": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview."
   },
   "blackBoxMessages": []
 }
