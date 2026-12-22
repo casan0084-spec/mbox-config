@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 153,
-    "versionName": "0.13.0",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.0.apk",
-    "sha256": "9bb189da4613161508266ca7ba5e23dcbde90e07f18fd23b16b6115ddfc96cff",
-    "notes": "Requiere Fire OS 6+ o Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance. / Requires Fire OS 6+ or Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress.",
-    "notesEs": "Requiere Fire OS 6+ o Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
-    "notesEn": "Requires Fire OS 6+ or Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress."
+    "versionCode": 154,
+    "versionName": "0.13.1",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.1.apk",
+    "sha256": "a181d21dae8b4f2c80117ba1bf6f14aab651b40a503046278be7e0fb2d59730e",
+    "notes": "Requiere Fire OS 6+ o Android 7+. Navega con más fluidez por Inicio. Al volver de un evento PPV, conservas tu selección. Desde Último canal puedes explorar la categoría completa. / Requires Fire OS 6+ or Android 7+. Enjoy smoother Home navigation. Return from a PPV event without losing your selection. Open Last channel to browse the full category.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Navega con más fluidez por Inicio. Al volver de un evento PPV, conservas tu selección. Desde Último canal puedes explorar la categoría completa.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. Enjoy smoother Home navigation. Return from a PPV event without losing your selection. Open Last channel to browse the full category."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
