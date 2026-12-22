@@ -2,12 +2,12 @@
   "schema": 1,
   "messages": [],
   "update": {
-    "versionCode": 22,
-    "versionName": "1.0.21",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.21.apk",
-    "sha256": "03ba7cbade46876e1ba30a3e349baf26da87e74b4c8b9fe0588f2a60e7b0ea08",
-    "notes": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso. / Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide.",
-    "notesEs": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso.",
-    "notesEn": "Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide."
+    "versionCode": 23,
+    "versionName": "1.0.22",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.22.apk",
+    "sha256": "b9b78c04a056f7ec9432ff4b0b5a17c316a234ebaca27792bf473113dc38df95",
+    "notes": "Requiere Fire OS 6+ o Android 7+. Al reanudar una película o un episodio, la primera imagen se sincroniza con el inicio de la reproducción. / Requires Fire OS 6+ or Android 7+. When you resume a movie or episode, the first frame is now synchronized with the start of playback.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Al reanudar una película o un episodio, la primera imagen se sincroniza con el inicio de la reproducción.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. When you resume a movie or episode, the first frame is now synchronized with the start of playback."
   }
 }

@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 23,
-    "versionName": "1.0.22",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.22.apk",
-    "sha256": "9917221978546641c6277926899c0beb6ba795d03cccc320baa7aae81d8237fa",
-    "notes": "Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide. / Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso.",
-    "notesEs": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso.",
-    "notesEn": "Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide."
+    "versionCode": 24,
+    "versionName": "1.0.23",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.23.apk",
+    "sha256": "4ec58c00b9c82ed0105848c5aaee8cc0d93f058ac914548f52d8f79f3113680c",
+    "notes": "Requires Fire OS 6+ or Android 7+. When you resume a movie or episode, the first frame is now synchronized with the start of playback. / Requiere Fire OS 6+ o Android 7+. Al reanudar una película o un episodio, la primera imagen se sincroniza con el inicio de la reproducción.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Al reanudar una película o un episodio, la primera imagen se sincroniza con el inicio de la reproducción.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. When you resume a movie or episode, the first frame is now synchronized with the start of playback."
   },
   "blackBoxMessages": []
 }
