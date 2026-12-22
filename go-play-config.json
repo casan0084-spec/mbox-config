@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 22,
-    "versionName": "1.0.21",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.21.apk",
-    "sha256": "da96bbf388d6806b6fad3ac12f3d1dff768d110ad77fed396fa54664a8442e63",
-    "notes": "Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress. / Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
-    "notesEs": "Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
-    "notesEn": "Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress."
+    "versionCode": 23,
+    "versionName": "1.0.22",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.22.apk",
+    "sha256": "9917221978546641c6277926899c0beb6ba795d03cccc320baa7aae81d8237fa",
+    "notes": "Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide. / Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide."
   },
   "blackBoxMessages": []
 }

@@ -2,12 +2,12 @@
   "schema": 1,
   "messages": [],
   "update": {
-    "versionCode": 21,
-    "versionName": "1.0.20",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.20.apk",
-    "sha256": "2eaa30411b97c29b598a34a2a9110dde6f1f77db36dfbda25694c6aa581d603c",
-    "notes": "Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance. / Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress.",
-    "notesEs": "Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
-    "notesEn": "Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress."
+    "versionCode": 22,
+    "versionName": "1.0.21",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/IMPERIUM-TV-1.0.21.apk",
+    "sha256": "03ba7cbade46876e1ba30a3e349baf26da87e74b4c8b9fe0588f2a60e7b0ea08",
+    "notes": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso. / Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide."
   }
 }

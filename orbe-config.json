@@ -1,12 +1,12 @@
 {
   "packageName": "com.solano.orbetv",
   "update": {
-    "notesEs": "Fire OS 5+ / Android 5.1+. Nuevo Inicio con menú desplegable y acceso al último canal. Explora PPV por evento o categoría. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
-    "notesEn": "Fire OS 5+ / Android 5.1+. New Home with an expanding menu and a shortcut to your last channel. Browse PPV by event or category. Press OK to resume or hold OK to hide without losing progress.",
-    "versionCode": 17,
-    "versionName": "1.0.16",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.16.apk",
-    "sha256": "dd99ef532e45befc72dd3d10405bf18e8044a2e00bf64d677ab2a421a6d3a69e",
-    "notes": "Fire OS 5+ / Android 5.1+. Nuevo Inicio con menú desplegable y acceso al último canal. Explora PPV por evento o categoría. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance. / Fire OS 5+ / Android 5.1+. New Home with an expanding menu and a shortcut to your last channel. Browse PPV by event or category. Press OK to resume or hold OK to hide without losing progress."
+    "notesEs": "Requiere Fire OS 5+ o Android 5.1+. Inicio más fluido y PPV por categorías. Desde Último canal, pulsa Izquierda en la lista para cambiar de categoría. Consulta Ajustes > Guía rápida.",
+    "notesEn": "Requires Fire OS 5+ or Android 5.1+. Smoother Home navigation and PPV by category. From Last channel, press Left in the channel list to switch categories. See Settings > Quick guide.",
+    "versionCode": 18,
+    "versionName": "1.0.17",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.17.apk",
+    "sha256": "4b71b205ba1589cbab59518b912787d5d7640901844d3f2b38bb21695f8b4e95",
+    "notes": "Requiere Fire OS 5+ o Android 5.1+. Inicio más fluido y PPV por categorías. Desde Último canal, pulsa Izquierda en la lista para cambiar de categoría. Consulta Ajustes > Guía rápida. / Requires Fire OS 5+ or Android 5.1+. Smoother Home navigation and PPV by category. From Last channel, press Left in the channel list to switch categories. See Settings > Quick guide."
   }
 }
