@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 152,
-    "versionName": "0.12.27",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.12.27.apk",
-    "sha256": "30723fd07f079ccc05975611e7bd33775374815fc0bca236dcece6310cd9a13f",
-    "notes": "Descubre hasta seis canales de PPV en Inicio, con prioridad para los eventos de hoy. Conservamos Continuar viendo. / Find up to six PPV channels on Home, with today's events first. Continue Watching is still here.",
-    "notesEs": "Descubre hasta seis canales de PPV en Inicio, con prioridad para los eventos de hoy. Conservamos Continuar viendo.",
-    "notesEn": "Find up to six PPV channels on Home, with today's events first. Continue Watching is still here."
+    "versionCode": 153,
+    "versionName": "0.13.0",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.0.apk",
+    "sha256": "9bb189da4613161508266ca7ba5e23dcbde90e07f18fd23b16b6115ddfc96cff",
+    "notes": "Requiere Fire OS 6+ o Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance. / Requires Fire OS 6+ or Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
