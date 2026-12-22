@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "blackBoxUpdate": {
-    "versionCode": 21,
-    "versionName": "1.0.20",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.20.apk",
-    "sha256": "023a8ea14915bfc20a87b34803b5f2e2c6e05d9eb1f00743f2db53ea769a4a5b",
-    "notes": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview. / Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
-    "notesEs": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
-    "notesEn": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview."
+    "versionCode": 22,
+    "versionName": "1.0.21",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/GO-PLAY-Plus-TV-1.0.21.apk",
+    "sha256": "da96bbf388d6806b6fad3ac12f3d1dff768d110ad77fed396fa54664a8442e63",
+    "notes": "Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress. / Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
+    "notesEs": "Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
+    "notesEn": "Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress."
   },
   "blackBoxMessages": []
 }

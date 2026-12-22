@@ -1,12 +1,12 @@
 {
   "packageName": "com.solano.orbetv",
   "update": {
-    "notesEs": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
-    "notesEn": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview.",
-    "versionCode": 16,
-    "versionName": "1.0.15",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.15.apk",
-    "sha256": "e9cec39cc75c4d6be0267a8d9cd6d44458650cd94a6e7cfce965783bfc771909",
-    "notes": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa. / Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview."
+    "notesEs": "Fire OS 5+ / Android 5.1+. Nuevo Inicio con menú desplegable y acceso al último canal. Explora PPV por evento o categoría. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
+    "notesEn": "Fire OS 5+ / Android 5.1+. New Home with an expanding menu and a shortcut to your last channel. Browse PPV by event or category. Press OK to resume or hold OK to hide without losing progress.",
+    "versionCode": 17,
+    "versionName": "1.0.16",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.16.apk",
+    "sha256": "dd99ef532e45befc72dd3d10405bf18e8044a2e00bf64d677ab2a421a6d3a69e",
+    "notes": "Fire OS 5+ / Android 5.1+. Nuevo Inicio con menú desplegable y acceso al último canal. Explora PPV por evento o categoría. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance. / Fire OS 5+ / Android 5.1+. New Home with an expanding menu and a shortcut to your last channel. Browse PPV by event or category. Press OK to resume or hold OK to hide without losing progress."
   }
 }

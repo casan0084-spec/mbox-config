@@ -13,13 +13,13 @@
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 147,
-    "versionName": "0.12.22",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.22.apk",
-    "sha256": "47a43fce390f4e0b650147021dce7d1f1acae44053238f8a4767b85c4988446d",
-    "notes": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa. / Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview.",
-    "notesEs": "Inicio destaca hasta seis canales de PPV con los eventos de hoy. Pulsa Atrás en TV en vivo para seguir viendo el canal en la vista previa.",
-    "notesEn": "Home highlights up to six PPV channels with today's events. Press Back in live TV to keep watching in the preview."
+    "versionCode": 148,
+    "versionName": "0.12.23",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.23.apk",
+    "sha256": "36923555d702099f5965c35edd7819da5bd2f332fe438cdd965704c2d1d28bde",
+    "notes": "Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance. / Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress.",
+    "notesEs": "Fire OS 6+ / Android 7+. Nuevo Inicio con menú desplegable, PPV de hoy y acceso al último canal. Pulsa OK para reanudar o mantén OK para ocultar sin perder el avance.",
+    "notesEn": "Fire OS 6+ / Android 7+. New Home with an expanding menu, today's PPV and a shortcut to your last channel. Press OK to resume or hold OK to hide without losing progress."
   },
   "mboxAccountMessagesV1": [],
   "blackBoxMessages": []
