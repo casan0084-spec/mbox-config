@@ -1,12 +1,12 @@
 {
   "packageName": "com.solano.orbetv",
   "update": {
-    "notesEs": "Requiere Fire OS 5+ o Android 5.1+. Mejoramos la navegación al abrir y cerrar el menú lateral.",
-    "notesEn": "Requires Fire OS 5+ or Android 5.1+. Navigation is smoother when you open and close the side menu.",
-    "versionCode": 19,
-    "versionName": "1.0.18",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.18.apk",
-    "sha256": "13d30d785b212bfaa3d0dcbdd015daf55d9c4cdfa6d0e1443336dcc9bdf478b0",
-    "notes": "Requiere Fire OS 5+ o Android 5.1+. Mejoramos la navegación al abrir y cerrar el menú lateral. / Requires Fire OS 5+ or Android 5.1+. Navigation is smoother when you open and close the side menu."
+    "notesEs": "Requiere Fire OS 5+ o Android 5.1+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas.",
+    "notesEn": "Requires Fire OS 5+ or Android 5.1+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule.",
+    "versionCode": 20,
+    "versionName": "1.0.19",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/OrbeTV-1.0.19.apk",
+    "sha256": "a53a25b87d2ec1eb988a554280e60e6cb97c938df7b9a563ea023a259fcfb9ae",
+    "notes": "Requiere Fire OS 5+ o Android 5.1+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas. / Requires Fire OS 5+ or Android 5.1+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule."
   }
 }

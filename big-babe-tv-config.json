@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "messages": [],
+  "expiryReminders": true,
+  "update": {
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "sha256": "567cce74356b7378e0ccaf8fa5a8fa1a7a802c18b5e6a724806087cf355ffc8b",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Big-Babe-TV-1.0.1.apk",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule.",
+    "notes": "Requires Fire OS 6+ or Android 7+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule. / Requiere Fire OS 6+ o Android 7+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas."
+  }
+}

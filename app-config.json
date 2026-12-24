@@ -2,24 +2,24 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 156,
-    "versionName": "0.13.3",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.3.apk",
-    "sha256": "9af8fda31e41b26802efa2e2d5860d233ceebdbea44371b8a5cf21c9e59c01d5",
-    "notes": "Requiere Fire OS 6+ o Android 7+. Al reanudar una película o un episodio, la primera imagen se sincroniza con el inicio de la reproducción. / Requires Fire OS 6+ or Android 7+. When you resume a movie or episode, the first frame is now synchronized with the start of playback.",
-    "notesEs": "Requiere Fire OS 6+ o Android 7+. Al reanudar una película o un episodio, la primera imagen se sincroniza con el inicio de la reproducción.",
-    "notesEn": "Requires Fire OS 6+ or Android 7+. When you resume a movie or episode, the first frame is now synchronized with the start of playback."
+    "versionCode": 157,
+    "versionName": "0.13.4",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.4.apk",
+    "sha256": "0b868b5e110ce10720d7873d3a82be8eaac42815d5ae62c965f901cfbe89d4fd",
+    "notes": "Requiere Fire OS 6+ o Android 7+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas. / Requires Fire OS 6+ or Android 7+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
   "blackBoxUpdate": {
-    "versionCode": 149,
-    "versionName": "0.12.24",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.24.apk",
-    "sha256": "315771203c73ddc1d707cd998793ac36005d98e0743b2153ad9e4b03fa261231",
-    "notes": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso. / Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide.",
-    "notesEs": "Requiere Fire OS 6+ o Android 7+. Inicio más fluido. Al volver de PPV conservas tu selección. Desde Último canal puedes explorar la categoría completa. Consulta la nueva guía en Ajustes > Ayuda y aplicación > Guía de uso.",
-    "notesEn": "Requires Fire OS 6+ or Android 7+. Smoother Home navigation. Return from PPV without losing your selection. Open Last channel to browse the full category. Find the new guide in Settings > Help & application > User guide."
+    "versionCode": 151,
+    "versionName": "0.12.26",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/Black-Box-Plus-TV-0.12.26.apk",
+    "sha256": "9efb2a6f65ce397f2c84b784a906dc1e45580794cd206b0abe117e3d59bd968f",
+    "notes": "Requiere Fire OS 6+ o Android 7+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas. / Requires Fire OS 6+ or Android 7+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule.",
+    "notesEs": "Requiere Fire OS 6+ o Android 7+. Abre Favoritos > Ver guía de TV para consultar la programación. En Ajustes > Hora y guía puedes elegir tu zona horaria y corregir el horario de los programas.",
+    "notesEn": "Requires Fire OS 6+ or Android 7+. Open Favorites > View TV Guide to see what’s on your saved channels. Open Settings > Time & TV guide to select your time zone and adjust the schedule."
   },
   "mboxAccountMessagesV1": [],
   "blackBoxMessages": []
