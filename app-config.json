@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 158,
-    "versionName": "0.13.5",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.5.apk",
-    "sha256": "d27732a026da882573026bb2bd17e1ce5b8b0e47abd798ed929005b3bea6d00e",
-    "notes": "Ahora la guía, los canales y los eventos PPV muestran la hora en formato de 12 horas con AM y PM. Se conserva tu zona horaria. Requiere Fire OS 6+ o Android 7+. / The guide, channels and PPV events now show 12-hour time with AM and PM. Your time zone stays the same. Requires Fire OS 6+ or Android 7+.",
-    "notesEs": "Ahora la guía, los canales y los eventos PPV muestran la hora en formato de 12 horas con AM y PM. Se conserva tu zona horaria. Requiere Fire OS 6+ o Android 7+.",
-    "notesEn": "The guide, channels and PPV events now show 12-hour time with AM and PM. Your time zone stays the same. Requires Fire OS 6+ or Android 7+."
+    "versionCode": 159,
+    "versionName": "0.13.6",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.6.apk",
+    "sha256": "ecdea389e1a45e6eda923c72aba6e24aedf2f1b971b9e8590797c7021c4fc88d",
+    "notes": "En Inicio, abre Cambiar lista, elige otra cuenta guardada y pulsa OK. Cada cuenta conserva sus favoritos y su progreso. Requiere Fire OS 6+ o Android 7+. / On Home, open Switch playlist, choose another saved account and press OK. Each account keeps its favorites and watch progress. Requires Fire OS 6+ or Android 7+.",
+    "notesEs": "En Inicio, abre Cambiar lista, elige otra cuenta guardada y pulsa OK. Cada cuenta conserva sus favoritos y su progreso. Requiere Fire OS 6+ o Android 7+.",
+    "notesEn": "On Home, open Switch playlist, choose another saved account and press OK. Each account keeps its favorites and watch progress. Requires Fire OS 6+ or Android 7+."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
