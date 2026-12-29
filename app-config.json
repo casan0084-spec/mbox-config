@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 164,
-    "versionName": "0.13.11",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.11.apk",
-    "sha256": "0deae44fe18e790c9b654f3b7bf9f9bb0ce66a8ce09fd6fb474b22633883be7d",
-    "notes": "Nuevo logo de MBOX+ TV. Ahora se ve centrado al iniciar sesión y más claro en el menú y los avisos. También ajustamos la recuperación de la señal en TV en vivo. / The new MBOX+ TV logo is centered on the sign-in screen and easier to see in the menu and alerts. We also adjusted how live TV reconnects after a signal interruption.",
-    "notesEs": "Nuevo logo de MBOX+ TV. Ahora se ve centrado al iniciar sesión y más claro en el menú y los avisos. También ajustamos la recuperación de la señal en TV en vivo.",
-    "notesEn": "The new MBOX+ TV logo is centered on the sign-in screen and easier to see in the menu and alerts. We also adjusted how live TV reconnects after a signal interruption."
+    "versionCode": 165,
+    "versionName": "0.13.12",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.12.apk",
+    "sha256": "0e4707279db3662e9fc0378347a40e390ec515204a7dda589617b7b06244e8d4",
+    "notes": "En Inicio, abre Ver lista de canales. En Todos los canales verás primero Noticias y Cultura. Los eventos con fecha pasada van al final. Pulsa Atrás para seguir viendo el canal en la ventana pequeña. / Select View channel list on Home. All channels now shows news and culture first, with past events at the end. Press Back from full screen to keep watching in the preview.",
+    "notesEs": "En Inicio, abre Ver lista de canales. En Todos los canales verás primero Noticias y Cultura. Los eventos con fecha pasada van al final. Pulsa Atrás para seguir viendo el canal en la ventana pequeña.",
+    "notesEn": "Select View channel list on Home. All channels now shows news and culture first, with past events at the end. Press Back from full screen to keep watching in the preview."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
