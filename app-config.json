@@ -2,13 +2,13 @@
   "schema": 1,
   "expiryReminders": true,
   "update": {
-    "versionCode": 159,
-    "versionName": "0.13.6",
-    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.6.apk",
-    "sha256": "ecdea389e1a45e6eda923c72aba6e24aedf2f1b971b9e8590797c7021c4fc88d",
-    "notes": "En Inicio, abre Cambiar lista, elige otra cuenta guardada y pulsa OK. Cada cuenta conserva sus favoritos y su progreso. Requiere Fire OS 6+ o Android 7+. / On Home, open Switch playlist, choose another saved account and press OK. Each account keeps its favorites and watch progress. Requires Fire OS 6+ or Android 7+.",
-    "notesEs": "En Inicio, abre Cambiar lista, elige otra cuenta guardada y pulsa OK. Cada cuenta conserva sus favoritos y su progreso. Requiere Fire OS 6+ o Android 7+.",
-    "notesEn": "On Home, open Switch playlist, choose another saved account and press OK. Each account keeps its favorites and watch progress. Requires Fire OS 6+ or Android 7+."
+    "versionCode": 164,
+    "versionName": "0.13.11",
+    "apkUrl": "https://casan0084-spec.github.io/mbox-config/MBOX-Plus-TV-0.13.11.apk",
+    "sha256": "0deae44fe18e790c9b654f3b7bf9f9bb0ce66a8ce09fd6fb474b22633883be7d",
+    "notes": "Nuevo logo de MBOX+ TV. Ahora se ve centrado al iniciar sesión y más claro en el menú y los avisos. También ajustamos la recuperación de la señal en TV en vivo. / The new MBOX+ TV logo is centered on the sign-in screen and easier to see in the menu and alerts. We also adjusted how live TV reconnects after a signal interruption.",
+    "notesEs": "Nuevo logo de MBOX+ TV. Ahora se ve centrado al iniciar sesión y más claro en el menú y los avisos. También ajustamos la recuperación de la señal en TV en vivo.",
+    "notesEn": "The new MBOX+ TV logo is centered on the sign-in screen and easier to see in the menu and alerts. We also adjusted how live TV reconnects after a signal interruption."
   },
   "messages": [],
   "reportsUrl": "https://octo26-pc.tailcc5d07.ts.net:8443/v1/reports",
